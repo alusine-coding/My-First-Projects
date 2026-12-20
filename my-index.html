@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ALUSINE TURAY</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>MYSELF AND MY BELOVED FAMILY</h1>
+        <p>I am Alusine Turay, a Sierra Leonean living in Egypt.</p>
+        <p>Learning to Code from Scratch at Rise Academy</p> 
+        <p>Married with a wife and two children.</p>
+        <div class="box">
+            <h2>My Wife</h2>
+            <p>I am Blessed to Have a Religious, Humble, Kind, Compassionate, Upright and Beautiful Woman.</p>
+            <p>She is a Korankoh by Tribe and a Tailor by Occupation</p>
+        </div>
+        <div class="box">
+            <h2>About My Children</h2>
+            <p>I have a boy and a girl, whose names are Ismail Turay and Maryama Turay.</p>
+        </div>
+        <div class="box">
+            <h2>My Son</h2>
+            <p>My son is 6 years old and he's in primary two</p>
+        </div>
+        <div class="box">
+            <h2>My Daughter</h2>
+            <p>My daughter is 3 years old and currently in Nursery 1</p>
+        </div>
+        <div class="box">
+            <h2>About My Family</h2>
+            <p>I Love My Family so MUCH</p>
+        </div>
+        <div class="box">
+            <h2>Talk To Me</h2>
+            <p id="message">Click the button below...</p>
+            <button onclick="sayHello()">Say Hello</button>
+            <button onclick="sayBye()">Say Goodbye</button>
+        </div>
+        <div class="box">
+            <h2>My Counter</h2>
+            <p>You have clicked:</p>
+            <p id="count" style="font-size: 40px; font-weight: bold;">0</p>
+            <button onclick="increase()">Click Me +1</button>
+            <button onclick="resetCount()">Reset</button>
+        </div>
+        <script>
+            function sayHello() {
+                document.getElementById("message").innerHTML = "I Love My Family so Much! Ayesha-My Mife-, Ismail and Mariama";
+            }
+            function sayBye() {
+                document.getElementById("message").innerHTML = "Goodbye! See you tomorrow for Day 8!";
+            }
+            let count = 0;
+            function increase() {
+                count = count + 1;
+                document.getElementById("count").innerHTML = count;
+            }
+            function resetCount() {
+                count = 0;
+                document.getElementById("count").innerHTML = count;
+            }
+        </script>
+    </body>
+</html>

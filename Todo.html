@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>To-Do List</title>
+  <style>
+    body { font-family: Arial; text-align: center; padding: 40px; background: #0f172a; color: white; }
+    input { padding: 10px; font-size: 18px; width: 250px; }
+    button { padding: 10px 20px; font-size: 18px; cursor: pointer; }
+    li { font-size: 18px; margin: 10px; cursor: pointer; list-style: none; }
+    li:hover { color: red; }
+  </style>
+</head>
+<body>
+  <h2>My To-Do List</h2>
+  <input type="text" id="task" placeholder="Type a task...">
+  <button onclick="addTask()">Add</button>
+  <ul id="list"></ul>
+  <p>Click a task to delete it</p>
+
+  <script>
+    function addTask() {
+      let input = document.getElementById("task");
+      let text = input.value;
+      if (text === "") return;
+      let li = document.createElement("li");
+      li.innerText = text;
+      li.onclick = function() { li.remove(); };
+      document.getElementById("list").appendChild(li);
+      input.value = "";
+    }
+  </script>
+</body>
+</html>
