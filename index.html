@@ -28,5 +28,34 @@
   <h2>Time of Cmpletion</h2>
   <p>Hopefully within a year and a half</p>
 </dive>
+     <div class="box">
+            <h2>Talk To Me</h2>
+            <p id="message">Click the button below...</p>
+            <button onclick="sayHello()">Say Hello</button>
+            <button onclick="sayBye()">Say Goodbye</button>
+        </div>
+        <div class="box">
+            <h2>My Counter</h2>
+            <p>You have clicked:</p>
+            <p id="count" style="font-size: 40px; font-weight: bold;">0</p>
+            <button onclick="increase()">Click Me +1</button>
+            <button onclick="resetCount()">Reset</button>
+        </div>
+        <script>
+            function sayHello() {
+                document.getElementById("message").innerHTML = "I Love My Family so Much! Ayesha-My Mife-, Ismail and Mariama";
+            }
+            function sayBye() {
+                document.getElementById("message").innerHTML = "Goodbye! See you tomorrow for Day 8!";
+            }
+            let count = 0;
+            function increase() {
+                count = count + 1;
+                document.getElementById("count").innerHTML = count;
+            }
+            function resetCount() {
+                count = 0;
+                document.getElementById("count").innerHTML = count;
+            }
   </body>
 </html>
